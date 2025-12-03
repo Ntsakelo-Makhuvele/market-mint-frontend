@@ -49,7 +49,7 @@ const Nav = () => {
             ))}
           </div> */}
           <div className="hidden lg:flex lg:flex-1 lg:justify-end">
-            
+            <Link to="/login" className='rounded-[20px] p-2 bg-indigo-400 w-[80px] text-center text-white font-roboto-regular'>Login</Link>
           </div>
         </nav>
         <Dialog open={mobileMenuOpen} onClose={setMobileMenuOpen} className="lg:hidden">
