@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'RobotoLight';
+  src: url('../src/assets/fonts/Roboto-Light.ttf') format(truetype);
+}
+
+@font-face {
+  font-family: 'RobotoRegular';
+  src: url('../src/assets/fonts/Roboto-Regular.ttf') format(truetype);
+}
+
+@theme{
+ --font-roboto-regular: RobotoRegular;
+ --font-roboto-light: RobotoLight
+}
